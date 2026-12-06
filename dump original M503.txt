@@ -1,0 +1,31 @@
+Steps per unit:
+  M92 X80.00 Y100.00 Z400.00 E405.00
+
+Maximum feedrates (mm/s):
+  M203 X100.00 Y100.00 Z20.00 E80.00
+
+Maximum Acceleration (mm/s2):
+  M201 X350 Y350 Z50 E30000
+
+Accelerations: P=printing, R=retract and T=travel
+  M204 P350.00 R3000.00 T350.00
+
+Advanced variables: S=Min feedrate (mm/s), T=Min travel feedrate (mm/s), B=minimum segment time (ms), X=maximum XY jerk (mm/s), Z=maximum Z jerk (mm/s), E=maximum E jerk (mm/s)
+  M205 S0.00 T0.00 B20000 X4.00 Y4.00 Z0.40 E20.00
+
+Home offset (mm)
+  M206 X0.00 Y0.00 Z0.00
+
+Z2 Endstop adjustment (mm):
+  M666 Z0.00
+
+PID settings:
+  M301 P20.00 I0.50 D106.55
+  M304 P97.10 I1.41 D1675.16
+
+Filament settings: Disabled
+  M200 D1.75
+  M200 D0
+
+Z-Probe Offset (mm):
+  M851 Z-14.30
